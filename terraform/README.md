@@ -86,7 +86,7 @@ cd ../TF_4/
 terraform init
 ```
 
-Make additions to the `main.tf` file to use the [gcs module](../../modules/gcs/README.md). Include only the required variables.
+Make additions to the `main.tf` file to use the [gcs module](modules/gcs/). Include only the required variables.
 
 ```bash
 terraform init
